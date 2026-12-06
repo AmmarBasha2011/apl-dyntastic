@@ -1,0 +1,20 @@
+{
+  "name": "dyntastic",
+  "package": "dyntastic",
+  "version": "1.0.0",
+  "title": "مكتبة dyntastic — مكتبة dyntastic للغة APL للغة APL",
+  "description": "مكتبة dyntastic للغة APL. كلمات عربية للغة APL تلف حزمة dyntastic.",
+  "entry": "dyntastic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dyntastic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dyntastic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dyntastic"
+}
