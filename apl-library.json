@@ -3,7 +3,7 @@
  "package": "dyntastic",
  "version": "1.0.0",
  "title": "مكتبة dyntastic للغة APL",
- "description": "مكتبة dyntastic للغة APL. كلمات عربية للغة APL تلف حزمة dyntastic.",
+ "description": "التعامل مع DynamoDB عبر pydantic بأسماء عربية: سمات الجداول وتحديثها.",
  "entry": "dyntastic_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
